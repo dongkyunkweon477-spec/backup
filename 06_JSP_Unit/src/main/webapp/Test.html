@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>단위 변환기</title>
+<style>
+/* 전체 페이지 스타일 */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* 폼 박스 스타일 */
+form {
+    background-color: #ffffff;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+/* 입력창 스타일 */
+input[type="text"], select {
+    width: 100%;
+    padding: 10px;
+    margin: 15px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+/* 버튼 스타일 */
+button {
+    padding: 12px 25px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    background-color: #4CAF50;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+/* 선택 박스 스타일 */
+select {
+    cursor: pointer;
+}
+</style>
+</head>
+<body>
+
+<form action="test.jsp">
+    <h2>단위 변환기</h2>
+    변환할 값 <br>
+    <input name="xx" type="text" placeholder="값 입력"><br>
+
+    <select name="test">
+        <option>cm → inch</option>
+        <option>m² → 평</option>
+        <option>C → F</option>
+        <option>km/h → mi/h</option>
+    </select><br>
+
+    <button type="submit">확인</button>
+</form>
+
+</body>
+</html>

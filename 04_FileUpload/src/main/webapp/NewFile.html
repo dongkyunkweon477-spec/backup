@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+
+<!-- 
+
+
+		jar 집어넣는곳
+
+		프로젝트 -> 빌드패스 ->lib(탭)    
+		
+		web(플젝) -> web-inf ->lib
+		cos.jar
+
+		파일 업로드가 필요하는 경우 html 에서 신경쓸 것이 단 2개
+		1. 요청 방식을 post 로 할 것
+		2. enctype(포장방식)을 multipart/form-data(박스 포장)으로
+ -->
+
+
+
+
+<form action="FileUpload" method="post" enctype="multipart/form-data">
+이름 : <input name="name">
+사진 : <input name="pic" type = "file">
+기타 : <input name="etc" type = "file">
+<button>upload</button>
+
+
+</form>
+
+
+</body>
+</html>

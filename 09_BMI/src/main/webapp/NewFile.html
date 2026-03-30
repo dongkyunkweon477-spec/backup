@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>BMI 검사</title>
+
+<style>
+
+body{
+    background-color:#f2f2f2;
+    font-family:Arial;
+}
+
+form{
+    width:300px;
+    margin:100px auto;
+    padding:20px;
+    background:white;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+input[type=text]{
+    width:100%;
+    padding:8px;
+    margin-top:5px;
+}
+
+input[type=submit]{
+    width:100%;
+    padding:10px;
+    background:#4CAF50;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+input[type=submit]:hover{
+    background:#45a049;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<form action="BMI.jsp" method="post" enctype="multipart/form-data">
+
+이름 <input type="text" name="name"><br><br>
+
+키(cm) <input type="text" name="height"><br><br>
+
+체중(kg) <input type="text" name="weight"><br><br>
+
+<input type="submit" value="BMI 검사">
+
+<div class="items">
+<div>사진</div>
+<div><input type="file" name="imgFile"></div>
+</div>
+
+</form>
+
+</body>
+</html>

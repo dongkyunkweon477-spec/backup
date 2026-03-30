@@ -1,0 +1,54 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+}
+
+/* 전체 레이아웃 */
+body{
+    display:flex;
+    flex-direction:column;
+    min-height:100vh;
+}
+
+/* header */
+.header{
+    background:#333;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+/* nav */
+.nav{
+    background:#f4f4f4;
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:15px;
+}
+
+.nav div a{
+    text-decoration:none;
+    color:#333;
+    font-weight:bold;
+}
+
+/* main */
+.main{
+    flex:1;
+    padding:40px;
+    background:#fafafa;
+}
+
+/* footer */
+.footer{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
